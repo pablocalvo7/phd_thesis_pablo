@@ -1,10 +1,12 @@
-\chapter{Invariance detection via inverse design}
+\chapter{Invariance symmetry discovery via multivalued inverse design}
 \nopagebreak
 \label{chap:chapter_1}
 \thispagestyle{empty}
 
 
 %%%%% INTRODUCTION %%%%%
+
+\section{Introduction}\label{sec:intro_1}
 
 Symmetries play an essential role in the understanding of physical theories. For example, continuous symmetries lead to conservation laws [REFs], and discrete symmetries (such as parity or time reversal) are key in studying spectral degeneracies in quantum mechanical systems [REFs].
 
@@ -23,6 +25,8 @@ To find these transformations, we introduce the Symmetry Seeker Neural Network (
 The text is structured as follows: we first introduce the SSNN algorithm and showcase its effectiveness on a simple mathematical problem. Then, we apply this method to examples in nanophotonics and quantum chemistry.
 
 %%%%% METHOD %%%%%
+
+\section{Problem statement and method}\label{sec:prob_st_met_1}
 
 \begin{figure}
     \centering
@@ -113,6 +117,8 @@ In this simple example of the cubic root, where we know the ground truth symmetr
 
 %%%%% DIELECTRIC MULTI-LAYER %%%%%
 
+\section{Examples in physics}\label{sec:phys_ex_1}
+
 \begin{figure}
     \centering
     \includegraphics[scale=0.043]{figures/chapter_1/FIG_3.png}
@@ -183,9 +189,7 @@ In this study, we introduced the SSNN, a neural network architecture that can un
 Importantly, the SSNN method relies solely on a training dataset without requiring prior knowledge of either the system symmetry, the function $\vec{y}(\vec{x})$, or an oracle approximation of $\vec{y}$. 
 Additionally to the unveiling of symmetries, the SSNN can be used to perform inverse design in symmetric systems, identifying all sets of symmetry-related parameters that yield specific magnitudes in the target physical system. 
 
-We acknowledge Project PID2020-115221GB-C41, financed by MCIN/AEI/10.13039/501100011033, and the Aragon Government through Project Q-MAD. 
-%
-The code for this paper can be found online at [REFs].
+\section{General inverse design with non-linear branches}\label{sec:gen_inv_design_1}
 
 
 
